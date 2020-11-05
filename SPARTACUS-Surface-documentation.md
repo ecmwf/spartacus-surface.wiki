@@ -1,0 +1,1 @@
+Please read the [SPARTACUS-Surface User Guide (PDF)](https://github.com/ecmwf/spartacus-surface/raw/master/doc/spartacus_surface_documentation.pdf).

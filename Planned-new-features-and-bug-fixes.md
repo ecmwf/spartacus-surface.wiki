@@ -1,0 +1,1 @@
+* Provide the ability to compute mean radiant temperature at ground level taking into account the full angular distribution of radiation (i.e. all the SPARTACUS-Surface streams) projected on the upright human body.

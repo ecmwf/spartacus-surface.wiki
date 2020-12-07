@@ -16,3 +16,6 @@ At the moment the building fraction needs to be decreased by the machine epsilon
 * Check works with solar zenith angle of 0 and 90 degrees.
 
 * Fix urban solar solver for case when vegetation region has zero area and extinction of that region is zero - currently this leads to trying to solve matrix with a zero on the diagonal.
+
+Ltree = Lwall
+Dtree = 4*frac_tree / Ltree = 4*frac_tree / Lwall

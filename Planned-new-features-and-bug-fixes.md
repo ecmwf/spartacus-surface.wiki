@@ -12,3 +12,5 @@ At the moment the building fraction needs to be decreased by the machine epsilon
 * Include scattering and absorption by the air in the canopy. Scattering and absorption by the air in the canopy should be included, especially for the terrestrial infrared calculations, or situations with urban fog or very high air pollution.
 
 * Support for implicit solvers. Currently, the radiative exchanges can only be calculated based on the skin surface temperatures at the beginning of the time step. It might be possible to include an option for implicit solvers, thus re-calculating the radiative exchanges at the end of the time step.
+
+* Check works with solar zenith angle of 0 and 90 degrees.

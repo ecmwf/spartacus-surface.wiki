@@ -6,7 +6,7 @@
 
 * Support for implicit solvers. Currently, the radiative exchanges can only be calculated based on the skin surface temperatures at the beginning of the time step. It might be possible to include an option for implicit solvers, thus re-calculating the radiative exchanges at the end of the time step.
 
-* Check works with solar zenith angle of 0 and 90 degrees.
+* Check works with solar zenith angle of 0 and 90 degrees, and with all albedos being 1.0.
 
 * Fix urban solar solver for case when vegetation region has zero area and extinction of that region is zero - currently this leads to trying to solve matrix with a zero on the diagonal. Currently the empty-layer test case specifies missing value for veg extinction, whereas the problem arises when it is exactly zero.
 

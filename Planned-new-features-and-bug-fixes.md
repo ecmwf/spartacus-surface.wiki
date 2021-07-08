@@ -6,11 +6,15 @@
 
 * Support for implicit solvers. Currently, the radiative exchanges can only be calculated based on the skin surface temperatures at the beginning of the time step. It might be possible to include an option for implicit solvers, thus re-calculating the radiative exchanges at the end of the time step.
 
-* Check works with solar zenith angle of 0 and 90 degrees, and with all albedos being 1.0.
+* Fix simulation for solar zenith angle of 0 (and check 90 degrees), and with all albedos being 1.0.
 
 * Fix urban solar solver for case when vegetation region has zero area and extinction of that region is zero - currently this leads to trying to solve matrix with a zero on the diagonal. Currently the empty-layer test case specifies missing value for veg extinction, whereas the problem arises when it is exactly zero.
 
 * Add and verify test case for trees filling non-building area, to match TEB assumption (Ltree = Lwall, Dtree = 4*frac_tree / Ltree = 4*frac_tree / Lwall)
+
+* Fix calculation of vegetation fraction in case when vegetation fills the street
+
+* Wall absorption far too low in case of vegetation filling street, diffuse-only incoming, even when vegetation extinction is very small
 
 ## Completed
 
